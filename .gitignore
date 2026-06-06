@@ -1,0 +1,5 @@
+keys/
+sandbox/*.locked
+detector.log
+__pycache__/
+*.pyc
